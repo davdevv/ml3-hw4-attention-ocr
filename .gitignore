@@ -1,0 +1,17 @@
+.DS_Store
+.venv*/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pt
+*.pth
+*.npy
+*.npz
+.env
+.env.*
+data/
+runs/
+work/
+reproduced-study/
+outputs/
+*.zip
