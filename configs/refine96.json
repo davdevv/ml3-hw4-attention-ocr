@@ -1,0 +1,18 @@
+{
+  "seed": 2718,
+  "model": {"height": 96, "width": 384, "d_model": 256, "heads": 8, "layers": 4, "dropout": 0.1},
+  "epochs": 2,
+  "batch_size": 24,
+  "accumulation": 3,
+  "workers": 4,
+  "log_every_batches": 50,
+  "learning_rate": 0.00003,
+  "backbone_learning_rate": 0.000008,
+  "weight_decay": 0.01,
+  "warmup_epochs": 0.25,
+  "label_smoothing": 0.02,
+  "gradient_clip": 1.0,
+  "center_crop_probability": 0.3,
+  "perspective_probability": 0.25,
+  "stretch_probability": 0.25
+}

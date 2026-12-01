@@ -1,0 +1,20 @@
+{
+  "seed": 1618,
+  "model": {"height": 80, "width": 320, "d_model": 256, "heads": 8, "layers": 4, "dropout": 0.1, "rectify": true},
+  "epochs": 2,
+  "evaluate_initial": true,
+  "batch_size": 32,
+  "accumulation": 2,
+  "workers": 4,
+  "log_every_batches": 50,
+  "learning_rate": 0.00001,
+  "backbone_learning_rate": 0.000002,
+  "rectifier_learning_rate": 0.0003,
+  "weight_decay": 0.01,
+  "warmup_epochs": 0.25,
+  "label_smoothing": 0.02,
+  "gradient_clip": 1.0,
+  "center_crop_probability": 0.3,
+  "perspective_probability": 0.25,
+  "stretch_probability": 0.0
+}
