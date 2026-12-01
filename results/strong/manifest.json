@@ -1,0 +1,41 @@
+{
+  "config": {
+    "seed": 42,
+    "model": {
+      "height": 64,
+      "width": 256,
+      "d_model": 256,
+      "heads": 8,
+      "layers": 4,
+      "dropout": 0.1
+    },
+    "epochs": 20,
+    "batch_size": 32,
+    "accumulation": 2,
+    "workers": 4,
+    "learning_rate": 0.0003,
+    "backbone_learning_rate": 3e-05,
+    "weight_decay": 0.01,
+    "warmup_epochs": 1,
+    "label_smoothing": 0.05,
+    "gradient_clip": 1.0,
+    "early_stopping": 6,
+    "augment": true
+  },
+  "signature": {
+    "split_sha256": "769b3501379df44922e3f9d4970d0bc1f75a31c1a23f80fd190f5319bd756fb9",
+    "train_limit": null,
+    "val_limit": null,
+    "overfit": false,
+    "alphabet": "0123456789ABCEHKMOPTXY"
+  },
+  "device": "mps",
+  "parameters": 32254073,
+  "train_count": 21033,
+  "validation_count": 3506,
+  "evaluation": "held-out grouped validation",
+  "torch": "2.15.0",
+  "pretraining": "torchvision ImageNet1K ConvNeXt-Tiny",
+  "selection_metric": "mean raw Levenshtein distance, autoregressive greedy decoding",
+  "early_stopping_enabled": false
+}
