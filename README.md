@@ -2,7 +2,7 @@
 
 Решение ML3 AIM 2026 HW4: ConvNeXt Tiny с Transformer Decoder, ансамбль моделей 64 на 256 и 80 на 320, TTA, syntax-constrained beam search и MBR-декодирование. Для сдачи выбрана v6. Публичная оценка Kaggle: **0,029** по среднему расстоянию Левенштейна.
 
-[Отчёт, 2 страницы](report/report_v6.pdf) · [Редактируемый отчёт](report/report_v6.docx) · [Соревнование](https://www.kaggle.com/competitions/ml-3-aim-2026-hw-4) · [Материалы курса](https://github.com/SergeyMalashenko/2026_ML3)
+[Соревнование](https://www.kaggle.com/competitions/ml-3-aim-2026-hw-4) · [Материалы курса](https://github.com/SergeyMalashenko/2026_ML3)
 
 ## Состав
 
