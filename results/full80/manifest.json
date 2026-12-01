@@ -1,0 +1,37 @@
+{
+  "config": {
+    "seed": 2026,
+    "model": {
+      "height": 80,
+      "width": 320,
+      "d_model": 256,
+      "heads": 8,
+      "layers": 4,
+      "dropout": 0.1
+    },
+    "epochs": 2,
+    "batch_size": 32,
+    "accumulation": 2,
+    "workers": 4,
+    "learning_rate": 2e-05,
+    "backbone_learning_rate": 5e-06,
+    "weight_decay": 0.01,
+    "warmup_epochs": 0.25,
+    "label_smoothing": 0.02,
+    "gradient_clip": 1.0,
+    "center_crop_probability": 0.3,
+    "perspective_probability": 0.25
+  },
+  "signature": {
+    "alphabet": "0123456789ABCEHKMOPTXY",
+    "split_sha256": "769b3501379df44922e3f9d4970d0bc1f75a31c1a23f80fd190f5319bd756fb9",
+    "initial_weights_sha256": "18cf9c1281e48a3d9a433fee15f5d3c48cd905347950bff4079b38b099e54441",
+    "overfit": false,
+    "full_data": true,
+    "validation_used_for_training": true
+  },
+  "device": "mps",
+  "train_count": 24539,
+  "validation_count": 0,
+  "evaluation": "no independent validation; fixed epoch budget"
+}
