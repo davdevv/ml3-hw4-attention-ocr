@@ -1,0 +1,27 @@
+{
+  "seed": 17,
+  "fold": 0,
+  "selection": "minimum stratum and size imbalance; no model scores",
+  "score": 0.00012438808512685307,
+  "train_count": 21033,
+  "validation_count": 3506,
+  "train_unique_labels": 9646,
+  "validation_unique_labels": 1600,
+  "checks": {
+    "label_overlap": 0,
+    "hash_overlap": 0,
+    "group_id_overlap": 0,
+    "near_pair_overlap": 0
+  },
+  "composition": {
+    "train": {
+      "simple_fraction": 0.42048209955783766,
+      "length9_fraction": 0.46607711691152
+    },
+    "validation": {
+      "simple_fraction": 0.4204221334854535,
+      "length9_fraction": 0.46605818596691384
+    }
+  },
+  "sha256": "769b3501379df44922e3f9d4970d0bc1f75a31c1a23f80fd190f5319bd756fb9"
+}

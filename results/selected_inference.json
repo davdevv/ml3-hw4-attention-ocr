@@ -1,0 +1,60 @@
+{
+  "submission": "runs/improvement/submission_attention_v6.csv",
+  "csv_sha256": "23dddfcfa32ec94429cc547efef986b2026bcc41ec296bd1cea8827fb5ca7265",
+  "models": [
+    {
+      "checkpoint": "runs/strong/best.pt",
+      "sha256": "83d9b81ffc80d0f40071ee56779375bb4b90e4b9a3822e82aa09bb3d05eaac97",
+      "input": [
+        64,
+        256
+      ]
+    },
+    {
+      "checkpoint": "runs/full80/final.pt",
+      "sha256": "26d436e5c444dc972678f3344c2d24c6dc086e9ca803d43955462aff26f2d6ad",
+      "input": [
+        80,
+        320
+      ]
+    }
+  ],
+  "decoding": {
+    "views": [
+      "base",
+      "center",
+      "stretch"
+    ],
+    "equal_probability_mixture": false,
+    "beam_size": 8,
+    "format_constraint": true,
+    "minimum_expected_levenshtein": true,
+    "per_model_view_weights": [
+      0.375,
+      0.375,
+      0.25
+    ]
+  },
+  "postprocessing": [
+    "pixel_reference.py with similarity 0.995 and distinct-label margin 0.05",
+    "exact_references.py with RGB pixel equality and unanimous training labels"
+  ],
+  "training_images": 24539,
+  "validation_used_for_training": true,
+  "independent_validation_score": null,
+  "public_score": 0.029,
+  "previous_best_public_score_reported_by_user": 0.03198,
+  "target_public_score": 0.025,
+  "view_selection_validation_before_full_fit": {
+    "recipe": "stretch_quarter",
+    "count": 3506,
+    "levenshtein": 0.03679406731317741,
+    "exact_match": 0.975470621791215,
+    "cer": 0.004346068324236911,
+    "edits": 129,
+    "improved_images": 8,
+    "worsened_images": 1
+  },
+  "changed_vs_v5": 27,
+  "public_score_source": "reported and confirmed by user for v6"
+}
